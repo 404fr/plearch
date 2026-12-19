@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Plearch (playlist and search)",
+    "description": "Adds a search bar to the left side of the bottom player bar to search inside the playing playlist, queue songs, or play tracks in playlist context.",
+    "preview": "preview.png",
+    "main": "plearch.js",
+    "readme": "README.md",
+    "authors": [
+      {
+        "name": "404fr",
+        "url": "https://github.com/404fr"
+      }
+    ],
+    "tags": ["playlist", "search", "queue"]
+  }
+]
